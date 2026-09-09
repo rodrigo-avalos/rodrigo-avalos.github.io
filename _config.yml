@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Rodrigo Avalos"
 title_separator          : "-"
 name                     : "Rodrigo Avalos"
-description              : "Geometric Analysis, Differential Geometry and Mathematical Relativity"
+description              : "Rodrigo Avalos — Geometric Analysis, Differential Geometry, Partial Differential Equations and Mathematical General Relativity"
 url        : "https://rodrigo-avalos.github.io"
 baseurl    : ""
 repository : "rodrigo-avalos/rodrigo-avalos.github.io"
