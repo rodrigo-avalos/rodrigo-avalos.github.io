@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a mathematician working in **geometric analysis, differential geometry, partial differential equations, and mathematical general relativity**. I am currently a permanent member of the academic staff (*unbefristeter wissenschaftlicher Mitarbeiter*) at the [Department of Mathematics, University of Rostock](https://www.mathematik.uni-rostock.de/).
+I am **Rodrigo Avalos**, a mathematician working in **differential geometry, geometric analysis, partial differential equations, and mathematical general relativity**. I am currently a permanent member of the academic staff (*unbefristeter wissenschaftlicher Mitarbeiter*) at the Institut für Mathematik, University of Rostock.
 
 My research focuses on geometric partial differential equations arising in **conformal geometry and general relativity**. I am particularly interested in the Yamabe problem and related conformal equations, regularity questions for geometric structures of low regularity, asymptotically Euclidean manifolds, the Einstein constraint equations, and geometric invariants associated with isolated gravitational systems.
 
