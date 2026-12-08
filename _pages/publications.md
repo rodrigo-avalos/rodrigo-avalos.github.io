@@ -6,6 +6,10 @@ permalink: /publications/
 
 ## Preprints
 
+- **Bach-flat metrics and global regularity of conformal structures**  
+  with A. Cogo and A. Royo Abrego, 2026.  
+  [arXiv:2610.35257](https://arxiv.org/abs/2610.35257)
+
 - **Regularity of conformal structures on closed 3-manifolds**  
   with A. Cogo and A. Royo Abrego, 2025.  
   [arXiv:2511.00178](https://arxiv.org/abs/2511.00178)
@@ -22,11 +26,11 @@ permalink: /publications/
 
 ### 2026
 
-- **Sobolev regularity of compactified 3-manifolds and the ADM Center of Mass**  
-  *Annals of PDE*, accepted for publication, 2026.  
+- **Sobolev Regularity of Compactified 3-Manifolds and the ADM Center of Mass**  
+  *Annals of PDE* **12**, 35 (2026).  
   [arXiv:2403.04034](https://arxiv.org/abs/2403.04034) ·
   [DOI](https://doi.org/10.1007/s40818-026-00252-4)
-
+  
 - **Rigidity Theorems for Asymptotically Euclidean Q-singular Spaces**  
   with P. Laurain and N. Marque.  
   *Advances in Mathematics* **490**, 110850, 2026.  
