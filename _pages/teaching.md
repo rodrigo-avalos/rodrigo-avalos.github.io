@@ -8,6 +8,18 @@ permalink: /teaching/
 
 ### University of Rostock
 
+- **Curves and Surfaces (Seminar)** — Winter Semester 2026/27  
+  Bachelor's level, Instructor.
+
+- **Analysis I for Electrical Engineering** — Winter Semester 2026/27  
+  Bachelor's level, Tutor.
+
+- **Analysis III for Physics** — Winter Semester 2026/27  
+  Bachelor's level, Tutor.
+
+- **Functional Analysis** — Winter Semester 2026/27  
+  Master's level, Tutor.
+
 - **Analysis II** — Summer Semester 2026  
   Bachelor level, Tutor.
 
