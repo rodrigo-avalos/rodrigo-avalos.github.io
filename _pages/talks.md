@@ -6,6 +6,16 @@ permalink: /talks/
 
 ## Selected Talks
 
+### 2026
+
+- **From local regularity to asymptotic analysis in conformal geometry**  
+  Convergence or Scalar Curvature (COSC) Seminar, November 25, 2026.  
+  [Seminar website](https://sites.google.com/view/qiaochu-ma/cosc-seminar)
+
+- **Q-curvature positive energy theorems and applications**  
+  Geometric Analysis Workshop 2026, University of Würzburg, Germany, April 7–10, 2026.  
+  [Workshop website](https://sites.google.com/site/jesseratzkin/events/geometric-analysis-workshop-2026)
+
 ### 2025
 
 - **Yamabe metrics of Sobolev regularity**  
