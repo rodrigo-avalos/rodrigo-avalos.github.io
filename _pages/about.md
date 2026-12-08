@@ -13,6 +13,12 @@ My research focuses on geometric partial differential equations arising in **con
 
 Before joining the University of Rostock, I was a postdoctoral researcher at the University of Tübingen and an Alexander von Humboldt Postdoctoral Fellow at the Universities of Tübingen and Potsdam.
 
+## Updates
+
+- **March 2027:** I will be a Visiting Professor at the Federal University of Paraíba (UFPB), Brazil, within the framework of the CAPES/RECOLPRI program.
+
+- **Summer Semester 2027:** I will hold a Substitute Professorship (Vertretungsprofessur) in Geometric Analysis at the University of Tübingen, Germany.
+
 ## Research Interests
 
 - Geometric Analysis and Elliptic PDEs
